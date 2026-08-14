@@ -1,0 +1,126 @@
+{
+  "Electronics": {
+    "Mobiles & Accessories": [
+      "Smartphones", "Feature Phones", "Smartwatches", "Mobile Cases & Covers", "Screen Guards", "Power Banks", "Chargers & Cables", "Bluetooth Headsets", "Wired Earphones", "Mobile Holders"
+    ],
+    "Computers & Laptops": [
+      "Gaming Laptops", "Thin & Light Laptops", "Business Laptops", "Monitors", "Desktop PCs", "Keyboards", "Mice", "Webcams", "Hard Drives & SSDs", "Pendrives", "Routers & Modems"
+    ],
+    "Home Entertainment": [
+      "Smart TVs", "LED TVs", "Home Theatres", "Soundbars", "Bluetooth Speakers", "Party Speakers", "Projectors", "Streaming Devices", "TV Mounts & Stands"
+    ],
+    "Cameras & Photography": [
+      "DSLR Cameras", "Mirrorless Cameras", "Action Cameras", "Security Cameras", "Camera Lenses", "Tripods", "Memory Cards", "Camera Bags", "Flashes & Ring Lights"
+    ],
+    "Smart Wearables & Tech": [
+      "Smartwatches", "Fitness Bands", "VR Headsets", "Smart Home Devices", "Smart Plugs", "Smart Lights"
+    ]
+  },
+  "Fashion": {
+    "Men's Clothing": [
+      "T-Shirts", "Casual Shirts", "Formal Shirts", "Jeans", "Trousers", "Shorts & Cargos", "Suits & Blazers", "Sweaters & Jackets", "Ethnic Wear", "Kurtas", "Innerwear", "Sleepwear"
+    ],
+    "Women's Clothing": [
+      "Sarees", "Kurtas & Kurtis", "Lehenga Cholis", "Dresses", "Tops & Tunics", "Jeans & Jeggings", "Trousers & Capris", "Skirts", "Sweaters & Jackets", "Lingerie & Sleepwear", "Dupattas"
+    ],
+    "Kids' Clothing": [
+      "Boys' T-Shirts", "Boys' Jeans", "Boys' Ethnic Wear", "Girls' Dresses", "Girls' Tops", "Girls' Ethnic Wear", "Baby Care Clothes", "School Uniforms"
+    ],
+    "Footwear": [
+      "Men's Sports Shoes", "Men's Casual Shoes", "Men's Formal Shoes", "Men's Sandals", "Women's Flats", "Women's Heels", "Women's Wedges", "Women's Sports Shoes", "Kids' Shoes"
+    ],
+    "Accessories": [
+      "Watches", "Sunglasses", "Belts", "Wallets", "Jewellery", "Handbags", "Backpacks", "Luggage & Suitcases", "Ties", "Caps & Hats"
+    ]
+  },
+  "Home & Kitchen": {
+    "Kitchen & Dining": [
+      "Dinnerware Plates", "Tea Sets", "Coffee Mugs", "Cookware Sets", "Pressure Cookers", "Pans & Tawas", "Kitchen Storage", "Water Bottles", "Cutlery", "Choppers & Slicers", "Gas Stoves"
+    ],
+    "Home Decor": [
+      "Wall Art & Paintings", "Clocks", "Vases", "Candles & Fragrances", "Showpieces", "Photo Frames", "Wind Chimes", "Artificial Plants"
+    ],
+    "Furniture": [
+      "Living Room Sofas", "Coffee Tables", "TV Units", "Beds", "Wardrobes", "Mattresses", "Office Chairs", "Computer Tables", "Dining Tables", "Shoe Racks"
+    ],
+    "Home Furnishings": [
+      "Bedsheets", "Curtains", "Cushions & Covers", "Blankets & Quilts", "Towels", "Carpets & Rugs", "Mats"
+    ],
+    "Large Appliances": [
+      "Refrigerators", "Washing Machines", "Air Conditioners", "Microwave Ovens", "Dishwashers", "Chimneys"
+    ],
+    "Small Appliances": [
+      "Mixer Grinders", "Water Purifiers", "Electric Kettles", "Irons", "Vacuum Cleaners", "Air Purifiers", "Room Heaters", "Toasters"
+    ]
+  },
+  "Beauty & Personal Care": {
+    "Makeup": [
+      "Lipstick", "Foundation", "Eye Shadow", "Mascara", "Eyeliner", "Compact", "Nail Polish", "Makeup Brushes", "Primer", "Highlighter"
+    ],
+    "Skincare": [
+      "Face Wash", "Moisturizer", "Sunscreen", "Body Lotion", "Face Creams", "Face Scrubs", "Face Masks", "Serums"
+    ],
+    "Haircare": [
+      "Shampoo", "Conditioner", "Hair Oil", "Hair Serum", "Hair Colors", "Hair Styling Gels", "Hair Dryers", "Straighteners"
+    ],
+    "Fragrances": [
+      "Perfumes", "Deodorants", "Body Mists", "Attars"
+    ],
+    "Men's Grooming": [
+      "Trimmers", "Shaving Creams", "Razors", "Beard Oil", "Aftershave", "Men's Face Wash"
+    ]
+  },
+  "Sports, Fitness & Outdoors": {
+    "Cricket": [
+      "Bats", "Balls", "Kits", "Helmets", "Batting Gloves", "Pads", "Stumps"
+    ],
+    "Fitness Equipment": [
+      "Dumbbells", "Treadmills", "Yoga Mats", "Resistance Bands", "Exercise Bikes", "Home Gym Kits", "Push-up Bars"
+    ],
+    "Cycling": [
+      "Gear Cycles", "Mountain Bikes", "Kids Cycles", "Helmets", "Cycling Accessories", "Pumps"
+    ],
+    "Camping & Hiking": [
+      "Tents", "Sleeping Bags", "Trekking Poles", "Binoculars", "Flashlights", "Rucksacks"
+    ],
+    "Other Sports": [
+      "Badminton Rackets", "Football", "Basketball", "Tennis Rackets", "Swimming Goggles", "Skating Accessories"
+    ]
+  },
+  "Automotive": {
+    "Car Accessories": [
+      "Car Covers", "Seat Covers", "Car Perfumes", "Floor Mats", "Car Stereos", "Mobile Holders", "Cleaning Kits", "Dash Cams"
+    ],
+    "Bike Accessories": [
+      "Helmets", "Bike Covers", "Locks", "Riding Gloves", "Riding Jackets", "Bike Lights"
+    ],
+    "Tools & Spares": [
+      "Tyre Inflators", "Wrenches", "Engine Oil", "Batteries", "Spark Plugs"
+    ]
+  },
+  "Books, Toys & Baby": {
+    "Toys & Games": [
+      "Action Figures", "Board Games", "Puzzles", "Soft Toys", "Educational Toys", "Remote Control Cars", "Building Blocks", "Outdoor Toys"
+    ],
+    "Baby Care": [
+      "Diapers", "Baby Wipes", "Baby Powders", "Baby Creams", "Baby Shampoos", "Strollers", "Baby Carriers", "Feeding Bottles"
+    ],
+    "Books": [
+      "Fiction", "Non-Fiction", "Educational", "Children's Books", "Biographies", "Self-Help", "Competitive Exams"
+    ],
+    "Stationery": [
+      "Pens & Pencils", "Notebooks", "Calculators", "Art Supplies", "Office Supplies"
+    ]
+  },
+  "Health & Nutrition": {
+    "Nutrition": [
+      "Whey Protein", "Mass Gainers", "Vitamins & Supplements", "Energy Drinks", "Protein Bars"
+    ],
+    "Healthcare Devices": [
+      "Blood Pressure Monitors", "Thermometers", "Weighing Scales", "Oximeters", "Glucometers"
+    ],
+    "Ayurvedic & Herbal": [
+      "Chyawanprash", "Ashwagandha", "Honey", "Herbal Juices"
+    ]
+  }
+}
